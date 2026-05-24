@@ -1,6 +1,6 @@
 name = "accountsnif"
 main = "src/index.ts"
-compatibility_date = "2026-05-25"
+compatibility_date = "2026-05-24"
 
 [[d1_databases]]
 binding = "accountsnif_db"
