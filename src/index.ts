@@ -1,5 +1,5 @@
 interface Env {
-  DB: D1Database;
+  accountsnif_db: D1Database;
 }
 
 type ApiResponse = Record<string, unknown>;
@@ -63,7 +63,7 @@ async function createRecord(request: Request, env: Env): Promise<Response> {
   }
 
   const userAgent = request.headers.get("user-agent");
-  const result = await env.DB.prepare(
+  const result = await env.accountsnif_db.prepare(
     "INSERT INTO records (text, user_agent) VALUES (?, ?) RETURNING id"
   ).bind(text, userAgent).first<{ id: number }>();
 

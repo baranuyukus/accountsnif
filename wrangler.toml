@@ -3,6 +3,6 @@ main = "src/index.ts"
 compatibility_date = "2026-05-25"
 
 [[d1_databases]]
-binding = "DB"
+binding = "accountsnif_db"
 database_name = "accountsnif-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "27512a76-13b1-47cc-a505-acbf9181a55b"
